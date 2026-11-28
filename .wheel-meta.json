@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1005,
+  "structure": "umbrella",
+  "slug": "garagedoorrepairsinbrisbane-112",
+  "project": "garage-door-repairs-brisbane-faq-e00349117f41b883ab798636301f9b",
+  "parent_t1_ref": "garagedoorrepairsinbrisbane-155",
+  "node_role": "feeder",
+  "money_target": "garagedoorrepairsinbrisbane.com.au",
+  "primary_kw": "garage door repairs brisbane faq",
+  "intended_url": "https://aumedia.neocities.org/garage-door-repairs-brisbane-faq-e00349117f41b883ab798636301f9b/",
+  "tier": "T2",
+  "writeback_nonce": "49d2744084e50042",
+  "links": [
+    {
+      "target_url": "https://sitesau.github.io/garagedoorrepairsinbrisbane-155/",
+      "anchor": "the full guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "generic"
+    }
+  ]
+}
